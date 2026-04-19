@@ -1,0 +1,304 @@
+{
+  "_comment": "This file was generated automatically by Supernova.io and should not be changed manually. To modify the format or content of this file, please contact your design system team.",
+  "typography": {
+    "typography": {
+      "title-1": {
+        "value": "700 32px/40px Inter",
+        "type": "typography",
+        "description": "Main title of the page"
+      },
+      "title-2": {
+        "value": "640 24px/32px Inter",
+        "type": "typography"
+      },
+      "title-3": {
+        "value": "640 20px/28px Inter",
+        "type": "typography"
+      },
+      "title-4": {
+        "value": "640 16px/24px Inter",
+        "type": "typography"
+      },
+      "test": {
+        "value": "400 1px/20px Inter",
+        "type": "typography"
+      }
+    },
+    "body-large": {
+      "weight-semibold": {
+        "value": "500 16px/24px Inter",
+        "type": "typography",
+        "description": "For documentation body"
+      },
+      "weight-regular": {
+        "value": "400 16px/24px Inter",
+        "type": "typography",
+        "description": "For documentation body"
+      },
+      "weight-bold": {
+        "value": "640 16px/24px Inter",
+        "type": "typography",
+        "description": "For documentation body"
+      }
+    },
+    "body-default": {
+      "weight-regular": {
+        "value": "400 14px/20px Inter",
+        "type": "typography",
+        "description": "Default text for everything"
+      },
+      "weight-semibold": {
+        "value": "500 14px/20px Inter",
+        "type": "typography",
+        "description": "Default text for everything"
+      },
+      "weight-bold": {
+        "value": "640 14px/20px Inter",
+        "type": "typography",
+        "description": "Default text for everything"
+      }
+    },
+    "featured-1-large": {
+      "weight-bold": {
+        "value": "700 32px/40px Inter",
+        "type": "typography"
+      },
+      "weight-regular": {
+        "value": "400 32px/40px Inter",
+        "type": "typography"
+      },
+      "weight-medium": {
+        "value": "500 32px/40px Inter",
+        "type": "typography"
+      }
+    },
+    "featured-3-small": {
+      "weight-medium": {
+        "value": "500 20px/28px Inter",
+        "type": "typography"
+      },
+      "weight-regular": {
+        "value": "400 20px/28px Inter",
+        "type": "typography"
+      },
+      "weight-bold": {
+        "value": "700 20px/28px Inter",
+        "type": "typography"
+      }
+    },
+    "body-small": {
+      "weight-regular": {
+        "value": "400 12px/16px Inter",
+        "type": "typography"
+      },
+      "weight-semibold": {
+        "value": "500 12px/16px Inter",
+        "type": "typography"
+      },
+      "weight-bold": {
+        "value": "640 12px/16px Inter",
+        "type": "typography"
+      }
+    },
+    "caption": {
+      "weight-regular": {
+        "value": "400 12px/16px Inter",
+        "type": "typography"
+      },
+      "weight-semibold": {
+        "value": "500 12px/16px Inter",
+        "type": "typography"
+      },
+      "weight-bold": {
+        "value": "640 12px/16px Inter",
+        "type": "typography"
+      }
+    },
+    "caption-small": {
+      "weight-semibold": {
+        "value": "500 10px/12px Inter",
+        "type": "typography"
+      },
+      "weight-bold": {
+        "value": "640 10px/12px Inter",
+        "type": "typography"
+      }
+    },
+    "docs": {
+      "docs-title-1": {
+        "value": "640 28px/36px Inter",
+        "type": "typography"
+      },
+      "docs-title-2": {
+        "value": "640 24px/32px Inter",
+        "type": "typography"
+      },
+      "docs-title-3": {
+        "value": "640 20px/28px Inter",
+        "type": "typography"
+      },
+      "docs-title-4": {
+        "value": "640 18px/24px Inter",
+        "type": "typography"
+      },
+      "docs-title-5": {
+        "value": "640 16px/20px Inter",
+        "type": "typography"
+      },
+      "quote": {
+        "value": "400 20px/28px Inter",
+        "type": "typography"
+      },
+      "body-default": {
+        "value": "400 16px/24px Inter",
+        "type": "typography"
+      },
+      "body-medium": {
+        "value": "400 14px/20px Inter",
+        "type": "typography"
+      },
+      "body-medium-bold": {
+        "value": "700 14px/20px Inter",
+        "type": "typography"
+      },
+      "body-small": {
+        "value": "400 12px/16px Inter",
+        "type": "typography"
+      }
+    },
+    "featured-2-medium": {
+      "weight-regular": {
+        "value": "400 24px/32px Inter",
+        "type": "typography"
+      },
+      "weight-medium": {
+        "value": "500 24px/32px Inter",
+        "type": "typography"
+      },
+      "weight-bold": {
+        "value": "700 28.8px/32px Inter",
+        "type": "typography"
+      }
+    },
+    "kds-title": {
+      "3-xl": {
+        "value": "700 51px/115% National 2",
+        "type": "typography",
+        "description": "Use for hero values"
+      },
+      "2-xl": {
+        "value": "700 32px/115% National 2",
+        "type": "typography",
+        "description": "Use for page titles"
+      }
+    },
+    "kds-body-text": {
+      "medium": {
+        "emphasis": {
+          "value": "500 17px/140% National 2",
+          "type": "typography"
+        }
+      }
+    },
+    "material-theme": {
+      "display": {
+        "large": {
+          "value": "400 57px/64px Roboto",
+          "type": "typography"
+        },
+        "medium": {
+          "value": "400 45px/52px Roboto",
+          "type": "typography"
+        },
+        "small": {
+          "value": "400 36px/44px Roboto",
+          "type": "typography"
+        }
+      },
+      "headline": {
+        "large": {
+          "value": "400 32px/40px Roboto",
+          "type": "typography"
+        },
+        "medium": {
+          "value": "400 28px/36px Roboto",
+          "type": "typography"
+        },
+        "small": {
+          "value": "400 24px/32px Roboto",
+          "type": "typography"
+        }
+      },
+      "title": {
+        "large": {
+          "value": "400 22px/28px Roboto",
+          "type": "typography"
+        },
+        "medium": {
+          "value": "500 16px/24px Roboto",
+          "type": "typography"
+        },
+        "small": {
+          "value": "500 14px/20px Roboto",
+          "type": "typography"
+        }
+      },
+      "body": {
+        "large": {
+          "value": "400 16px/24px Roboto",
+          "type": "typography"
+        },
+        "medium": {
+          "value": "400 14px/20px Roboto",
+          "type": "typography"
+        },
+        "small": {
+          "value": "400 12px/16px Roboto",
+          "type": "typography"
+        }
+      },
+      "label": {
+        "large": {
+          "value": "500 14px/20px Roboto",
+          "type": "typography"
+        },
+        "medium": {
+          "value": "500 12px/16px Roboto",
+          "type": "typography"
+        },
+        "small": {
+          "value": "500 11px/16px Roboto",
+          "type": "typography"
+        }
+      }
+    },
+    "body": {
+      "body-1": {
+        "value": "400 16px/24px Inter",
+        "type": "typography"
+      },
+      "body-2": {
+        "value": "500 14px/20px Inter",
+        "type": "typography"
+      },
+      "body-3": {
+        "value": "400 12px/16px Inter",
+        "type": "typography"
+      }
+    },
+    "heading": {
+      "heading-1": {
+        "value": "600 36px/44px Inter",
+        "type": "typography"
+      },
+      "heading-2": {
+        "value": "600 28px/36px Inter",
+        "type": "typography"
+      },
+      "heading-3": {
+        "value": "600 18px/28px Inter",
+        "type": "typography"
+      }
+    }
+  }
+}

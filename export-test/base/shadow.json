@@ -1,0 +1,52 @@
+{
+  "_comment": "This file was generated automatically by Supernova.io and should not be changed manually. To modify the format or content of this file, please contact your design system team.",
+  "shadow": {
+    "shadow": {
+      "raised": {
+        "value": "0px 1px 3px -1px #09122a0f, 0px 1px 3px -3px #09122a1a",
+        "type": "shadow",
+        "description": "Use for actionable elements, such as buttons, etc."
+      },
+      "focus-ring": {
+        "value": "0px 0px 0px 3px #1a58d0, 0px 0px 0px 1px #ffffff",
+        "type": "shadow"
+      },
+      "overlay": {
+        "value": "0px 15px 25px 0px #14171f12, 0px 5px 10px 0px #14171f0d",
+        "type": "shadow"
+      },
+      "raised-reverse": {
+        "value": "0px -1px 2px -1px #14171f1a, 0px -2px 3px 0px #14171f1a",
+        "type": "shadow"
+      },
+      "overlay-reverse": {
+        "value": "0px -15px 25px 0px #14171f12, 0px -5px 10px 0px #14171f0d",
+        "type": "shadow"
+      },
+      "raised-side": {
+        "value": "-2px 0px 3px 0px #14171f1a, -1px 0px 2px -1px #14171f1a",
+        "type": "shadow"
+      },
+      "overlay-side": {
+        "value": "-5px 0px 10px 0px #14171f0d, -15px 0px 25px 0px #14171f12",
+        "type": "shadow"
+      },
+      "focus-ring-faded": {
+        "value": "0px 0px 0px 3px #5699ff4d, 0px 0px 0px 1px #ffffff",
+        "type": "shadow"
+      },
+      "white-overlay": {
+        "value": "0px 1.900371193885803px 3.167285203933716px 0px #00000040",
+        "type": "shadow"
+      },
+      "raised_1": {
+        "value": "0px 1px 3px -1px #14171f0f, 0px 2px 3px -3px #14171f1a",
+        "type": "shadow"
+      },
+      "overlay_1": {
+        "value": "0px 15px 25px 0px #14171f12, 0px 5px 10px 0px #14171f0d",
+        "type": "shadow"
+      }
+    }
+  }
+}

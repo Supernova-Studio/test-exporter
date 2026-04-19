@@ -1,0 +1,19 @@
+{
+  "_comment": "This file was generated automatically by Supernova.io and should not be changed manually. To modify the format or content of this file, please contact your design system team.",
+  "z-index": {
+    "z-index": {
+      "1": {
+        "value": "1",
+        "type": "zIndex"
+      },
+      "ref": {
+        "value": "1",
+        "type": "zIndex"
+      },
+      "abc": {
+        "value": "{zIndex.z-index.1}",
+        "type": "zIndex"
+      }
+    }
+  }
+}

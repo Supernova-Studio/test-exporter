@@ -1,0 +1,29 @@
+{
+  "_comment": "This file was generated automatically by Supernova.io and should not be changed manually. To modify the format or content of this file, please contact your design system team.",
+  "string": {
+    "palette": {
+      "green": {
+        "string": {
+          "value": "String value",
+          "type": "string"
+        }
+      },
+      "magenta": {
+        "string": {
+          "value": "String value",
+          "type": "string"
+        }
+      }
+    },
+    "string": {
+      "naming-is-hard": {
+        "value": "400 italic",
+        "type": "string"
+      },
+      "string": {
+        "value": "String value",
+        "type": "string"
+      }
+    }
+  }
+}
