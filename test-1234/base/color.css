@@ -1,0 +1,79 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  --color-color: #ffffff;
+  --color-test: #ffffff;
+  --color-neon-neon-primary: #1bc0cb;
+  --color-neon-neon-tint: #99ccd0;
+  --color-blue-blue-primary: #2766cb;
+  --color-blue-blue-light: #4677c7;
+  --color-blue-blue-tint: #93a9cc;
+  --color-teal-teal-primary: #277da1;
+  --color-teal-teal-light: #52899f;
+  --color-teal-teal-tint: #6a91a1;
+  --color-red-red-primary: #d32f2f;
+  --color-red-red-light: #f05252;
+  --color-red-red-tint: #fc9f9f;
+  --color-green-green-primary: #40a213;
+  --color-green-green-light: #43aa8b;
+  --color-green-green-tint: #ace392;
+  --color-purple-purple-primary: #6a27a1;
+  --color-purple-purple-light: #a12780;
+  --color-purple-purple-tint: #c87bbd;
+  --color-yellow-yellow-primary: #fcbd07;
+  --color-yellow-yellow-light: #fed662;
+  --color-yellow-yellow-tint: #ffe7a3;
+  --color-black-black-primary: #000000;
+  --color-black-black-light: #000000bf;
+  --color-black-black-tint: #00000080;
+  --color-black-black-min: #00000040;
+  --color-white-white-primary: #ffffff;
+  --color-white-white-light: #ffffffbf;
+  --color-white-white-tint: #ffffff80;
+  --color-white-white-min: #ffffff40;
+  --color-institucional-azul-tec: #0039a6;
+  --color-institucional-mitec-green: #cdde20;
+  --color-institucional-mitec-red: #ec2661;
+  --color-institucional-mitec-orange: #ff9901;
+  --color-institucional-mitec-blue: #00a7f7;
+  --color-backgrounds-dark-background-gradient: #000000bf;
+  --color-neon-neon-light: #63c3ca;
+  --color-neon-neon-primary: #1bc0cb;
+  --color-neon-neon-tint: #99ccd0;
+  --color-blue-blue-primary: #2766cb;
+  --color-blue-blue-light: #4677c7;
+  --color-blue-blue-tint: #93a9cc;
+  --color-teal-teal-primary: #277da1;
+  --color-teal-teal-light: #52899f;
+  --color-teal-teal-tint: #6a91a1;
+  --color-red-red-primary: #d32f2f;
+  --color-red-red-light: #f05252;
+  --color-red-red-tint: #fc9f9f;
+  --color-green-green-primary: #40a213;
+  --color-green-green-light: #43aa8b;
+  --color-green-green-tint: #ace392;
+  --color-purple-purple-primary: #6a27a1;
+  --color-purple-purple-light: #a12780;
+  --color-purple-purple-tint: #c87bbd;
+  --color-yellow-yellow-primary: #fcbd07;
+  --color-yellow-yellow-light: #fed662;
+  --color-yellow-yellow-tint: #ffe7a3;
+  --color-black-black-primary: #000000;
+  --color-black-black-light: #000000bf;
+  --color-black-black-tint: #00000080;
+  --color-black-black-min: #00000040;
+  --color-white-white-primary: #ffffff;
+  --color-white-white-light: #ffffffbf;
+  --color-white-white-tint: #ffffff80;
+  --color-white-white-min: #ffffff40;
+  --color-institucional-azul-tec: #0039a6;
+  --color-institucional-mitec-green: #cdde20;
+  --color-institucional-mitec-red: #ec2661;
+  --color-institucional-mitec-orange: #ff9901;
+  --color-institucional-mitec-blue: #00a7f7;
+  --color-backgrounds-dark-background-gradient: #000000bf;
+  --color-neon-neon-light: #63c3ca;
+}

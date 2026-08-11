@@ -1,0 +1,44 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  /* Web: Card/Button/Command Bar Rest
+Mobile: -- */
+  --shadow-elevation-light-shadow-04: 0px 0px 2px 0px #0000001f, 0px 2px 4px 0px #00000024;
+  /* Web: App Panes/Contextual Menu Rest, Card/Button Hovered, Command Bar Scroll
+Mobile: FAB Rest, App Bar Scroll */
+  --shadow-elevation-light-shadow-08: 0px 0px 2px 0px #0000001f, 0px 4px 8px 0px #00000024;
+  /* Web: Dropdown/Callout/TeachingUI/Tooltip/Flyout/People Card Rest, Search Invoked
+Mobile: Popover/Dropdown Rest */
+  --shadow-elevation-light-shadow-16: 0px 0px 2px 0px #0000001f, 0px 8px 16px 0px #00000024;
+  /* Web: Dialogs w Overlay Rest
+Mobile: Panels/Pop Up Dialogs Rest */
+  --shadow-elevation-light-shadow-64: 0px 0px 8px 0px #00000033, 0px 32px 64px 0px #0000003d;
+  --shadow-elevation-dark-shadow-08: 0px 0px 2px 0px #0000003d, 0px 4px 8px 0px #00000047;
+  --shadow-elevation-dark-shadow-16: 0px 0px 2px 0px #0000003d, 0px 8px 16px 0px #00000047;
+  --shadow-box-shadow-box-shadow-1: 1px 1px 2px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-2: 4px 4px 4px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-3: 8px 8px 8px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-4: 12px 12px 12px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-5: 16px 16px 16px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-6: 20px 20px 20px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-7: 12px 12px 4px 0px #00000054;
+  --shadow-box-shadow-box-shadow-1: 1px 1px 2px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-2: 4px 4px 4px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-3: 8px 8px 8px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-4: 12px 12px 12px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-5: 16px 16px 16px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-6: 20px 20px 20px 0px #1f222e80;
+  --shadow-box-shadow-box-shadow-7: 12px 12px 4px 0px #00000054;
+  /* Use for actionable elements, such as buttons, etc. */
+  --shadow-raised: 0px 1px 3px -1px #09122a0f, 0px 1px 3px -3px #09122a1a;
+  --shadow-overlay: 0px 15px 25px 0px #14171f12, 0px 5px 10px 0px #14171f0d;
+  --shadow-raised-reverse: 0px -1px 2px -1px #14171f1a, 0px -2px 3px 0px #14171f1a;
+  --shadow-overlay-reverse: 0px -15px 25px 0px #14171f12, 0px -5px 10px 0px #14171f0d;
+  --shadow-raised-side: -2px 0px 3px 0px #14171f1a, -1px 0px 2px -1px #14171f1a;
+  --shadow-overlay-side: -5px 0px 10px 0px #14171f0d, -15px 0px 25px 0px #14171f12;
+  --shadow-focus-ring: 0px 0px 0px 3px #1a58d0, 0px 0px 0px 1px #ffffff;
+  --shadow-focus-ring-faded: 0px 0px 0px 3px #5699ff4d, 0px 0px 0px 1px #ffffff;
+}

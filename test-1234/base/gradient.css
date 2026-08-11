@@ -1,0 +1,19 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  --gradient-general-gradients-gradient-school: linear-gradient(18.98321705922622deg, #2766cb 0%, #4677c7 100%);
+  --gradient-general-gradients-gradient-li-fe: linear-gradient(-165.96375653207352deg, #40a213 0.02%, #43aa8b 100%);
+  --gradient-general-gradients-gradient-event: linear-gradient(-164.99728397923138deg, #6a27a1 0%, #a12780 100%);
+  --gradient-general-gradients-gradient-button: linear-gradient(18.98321705922622deg, #277da1 0%, #2766cb 100%);
+  --gradient-general-gradients-skeleton: linear-gradient(90deg, #ebedf3 0%, #d3d7e4 100%);
+  --gradient-backgrounds-light-background-gradient: linear-gradient(180deg, #f0f8fe 0.06%, #ddeefc 100%);
+  --gradient-general-gradients-gradient-school: linear-gradient(18.98321705922622deg, #2766cb 0%, #4677c7 100%);
+  --gradient-general-gradients-gradient-li-fe: linear-gradient(-165.96375653207352deg, #40a213 0.02%, #43aa8b 100%);
+  --gradient-general-gradients-gradient-event: linear-gradient(-164.99728397923138deg, #6a27a1 0%, #a12780 100%);
+  --gradient-general-gradients-gradient-button: linear-gradient(18.98321705922622deg, #277da1 0%, #2766cb 100%);
+  --gradient-general-gradients-skeleton: linear-gradient(90deg, #ebedf3 0%, #d3d7e4 100%);
+  --gradient-backgrounds-light-background-gradient: linear-gradient(180deg, #f0f8fe 0.06%, #ddeefc 100%);
+}

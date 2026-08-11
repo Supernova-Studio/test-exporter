@@ -1,0 +1,107 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+:root {
+  --typography-hero-bold: 700 48px/72px "Poppins";
+  --typography-heading-1-bold: 700 36px/54px "Poppins";
+  --typography-heading-2-semibold: 600 24px/36px "Poppins";
+  --typography-heading-3-semibold: 400 20px/30px "Poppins";
+  --typography-heading-4-regular: 400 18px/27px "Poppins";
+  --typography-heading-4-semi-bold: 600 18px/27px "Poppins";
+  --typography-heading-4-light: 300 18px/36px "Poppins";
+  --typography-heading-5-regular: 400 16px/24px "Poppins";
+  --typography-heading-5-medium: 500 16px/24px "Poppins";
+  --typography-body-regular: 400 14px/21px "Poppins";
+  --typography-body-light: 300 14px/21px "Poppins";
+  --typography-body-medium: 500 14px/21px "Poppins";
+  /* multiple lines of text */
+  --typography-body-paragraph: 400 14px/21px "Poppins";
+  --typography-body-text-link: 600 14px/21px "Poppins";
+  --typography-body-text-link-underline: 400 14px/21px "Poppins";
+  --typography-body-small-regular: 400 12px/18px "Poppins";
+  --typography-body-small-light: 400 12px/18px "Poppins";
+  --typography-body-min-regular: 400 10px/12px "Poppins";
+  --typography-body-min-semibold: 600 10px/12px "Poppins";
+  --typography-body-min-light: 300 10px/12px "Poppins";
+  --typography-particularities-item-menu: 400 15px/149% "Poppins";
+  --typography-particularities-body-l-modal-regular: 400 20px/30px "Poppins";
+  --typography-body-small-semibold: 600 12px/18px "Poppins";
+  --typography-body-medium: 500 14px/21px "Poppins";
+  --typography-body-bold: 700 14px/21px "Poppins";
+  --typography-heading-5-light: 300 16px/24px "Poppins";
+  --typography-hero-bold: 700 48px/72px "Poppins";
+  --typography-heading-1-bold: 700 36px/54px "Poppins";
+  --typography-heading-2-semibold: 600 24px/36px "Poppins";
+  --typography-heading-3-semibold: 400 20px/30px "Poppins";
+  --typography-heading-4-regular: 400 18px/27px "Poppins";
+  --typography-heading-4-semi-bold: 600 18px/27px "Poppins";
+  --typography-heading-4-light: 300 18px/36px "Poppins";
+  --typography-heading-5-regular: 400 16px/24px "Poppins";
+  --typography-heading-5-medium: 500 16px/24px "Poppins";
+  --typography-body-regular: 400 14px/21px "Poppins";
+  --typography-body-light: 300 14px/21px "Poppins";
+  --typography-body-medium: 500 14px/21px "Poppins";
+  /* multiple lines of text */
+  --typography-body-paragraph: 400 14px/21px "Poppins";
+  --typography-body-text-link: 600 14px/21px "Poppins";
+  --typography-body-text-link-underline: 400 14px/21px "Poppins";
+  --typography-body-small-regular: 400 12px/18px "Poppins";
+  --typography-body-small-light: 400 12px/18px "Poppins";
+  --typography-body-min-regular: 400 10px/12px "Poppins";
+  --typography-body-min-semibold: 600 10px/12px "Poppins";
+  --typography-body-min-light: 300 10px/12px "Poppins";
+  --typography-particularities-item-menu: 400 15px/149% "Poppins";
+  --typography-particularities-body-l-modal-regular: 400 20px/30px "Poppins";
+  --typography-body-small-semibold: 600 12px/18px "Poppins";
+  --typography-body-medium: 500 14px/21px "Poppins";
+  --typography-body-bold: 700 14px/21px "Poppins";
+  --typography-heading-5-light: 300 16px/24px "Poppins";
+  /* Main title of the page */
+  --typography-title-1: 700 32px/40px "Inter";
+  --typography-title-2: 640 24px/32px "Inter";
+  --typography-title-3: 640 20px/28px "Inter";
+  --typography-title-4: 640 16px/24px "Inter";
+  /* For documentation body */
+  --typography-body-large-weight-regular: 400 16px/24px "Inter";
+  /* For documentation body */
+  --typography-body-large-weight-semibold: 500 16px/24px "Inter";
+  /* For documentation body */
+  --typography-body-large-weight-bold: 640 16px/24px "Inter";
+  /* Default text for everything */
+  --typography-body-default-weight-regular: 400 14px/20px "Inter";
+  /* Default text for everything */
+  --typography-body-default-weight-semibold: 500 14px/20px "Inter";
+  /* Default text for everything */
+  --typography-body-default-weight-bold: 640 14px/20px "Inter";
+  --typography-body-small-weight-regular: 400 12px/16px "Inter";
+  --typography-body-small-weight-semibold: 500 12px/16px "Inter";
+  --typography-body-small-weight-bold: 640 12px/16px "Inter";
+  --typography-caption-weight-regular: 400 12px/16px "Inter";
+  --typography-caption-weight-semibold: 500 12px/16px "Inter";
+  --typography-caption-weight-bold: 640 12px/16px "Inter";
+  --typography-caption-small-weight-semibold: 500 10px/12px "Inter";
+  --typography-caption-small-weight-bold: 640 10px/12px "Inter";
+  --typography-docs-docs-title-1: 640 28px/36px "Inter";
+  --typography-docs-docs-title-2: 640 24px/32px "Inter";
+  --typography-docs-docs-title-3: 640 20px/28px "Inter";
+  --typography-docs-docs-title-4: 640 18px/24px "Inter";
+  --typography-featured-1-large-weight-regular: 400 32px/40px "Inter";
+  --typography-featured-1-large-weight-medium: 500 32px/40px "Inter";
+  --typography-featured-1-large-weight-bold: 700 32px/40px "Inter";
+  --typography-featured-2-medium-weight-regular: 400 24px/32px "Inter";
+  --typography-featured-2-medium-weight-medium: 500 24px/32px "Inter";
+  --typography-featured-2-medium-weight-bold: 700 28.8px/32px "Inter";
+  --typography-featured-3-small-weight-regular: 400 20px/28px "Inter";
+  --typography-featured-3-small-weight-medium: 500 20px/28px "Inter";
+  --typography-featured-3-small-weight-bold: 700 20px/28px "Inter";
+  --typography-docs-docs-title-5: 640 16px/20px "Inter";
+  --typography-docs-quote: 400 20px/28px "Inter";
+  --typography-docs-body-default: 400 16px/24px "Inter";
+  --typography-docs-body-medium: 400 14px/20px "Inter";
+  --typography-docs-body-medium-bold: 700 14px/20px "Inter";
+  --typography-docs-body-small: 400 12px/16px "Inter";
+  --typography-loooooooooooooooooooooooooooooooooooooooooooooooooooooooobg: 400 14px/20px "Inter";
+  --typography-long-assign: var(--typography-loooooooooooooooooooooooooooooooooooooooooooooooooooooooobg);
+}
